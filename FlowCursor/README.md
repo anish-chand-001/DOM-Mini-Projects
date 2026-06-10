@@ -90,7 +90,7 @@ This project helps in understanding:
 
 > A smooth, lag-free custom cursor with natural trailing motion
 
-[FlowCursor Preview](./cursor.png)
+![FlowCursor Preview](./cursor.png)
 
 ---
 
