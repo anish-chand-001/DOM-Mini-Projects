@@ -10,6 +10,14 @@ This repository is built to show a practical learning journey through the DOM: s
 
 **Who this repository is for:** frontend learners, JavaScript developers strengthening DOM skills, and interview candidates who want practical examples of event-driven UI engineering.
 
+## 🌐 Live Demo
+
+🔗 **View Project Live:**
+https://anish-chand-001.github.io/DOM-Mini-Projects/
+
+Explore all interactive DOM projects directly in your browser without any setup.
+
+
 ## Repository Highlights
 
 | Area | Summary |
