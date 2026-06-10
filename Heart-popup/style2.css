@@ -60,5 +60,13 @@ body {
 }
 
 
+h2{
+    font-family: "Clash Display", sans-serif;
+    font-size: 4rem;
+    color: #fff;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
 
 /* ----------------------------------------------------------------------------------------- */

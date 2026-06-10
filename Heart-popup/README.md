@@ -4,6 +4,12 @@ A simple Instagram-inspired double tap like system built using **Vanilla JavaScr
 This project focuses on understanding real-world DOM manipulation, event handling, and smooth UI animations.
 
 ---
+## 📸 Preview
+
+
+![Heartpop Preview](./heartpop.png)
+
+---
 
 ## 🚀 Live Features
 
