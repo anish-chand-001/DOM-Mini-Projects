@@ -1,0 +1,153 @@
+@import url("https://api.fontshare.com/v2/css?f[]=clash-display@500&f[]=stardom@400&f[]=trench-slab@400&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Clash Display", sans-serif;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background: radial-gradient(circle at top, #1b3a3c, #0b1213);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h1{
+  font-size: 2rem;
+  margin: 22px;
+  color: #ccda47;
+}
+/* MAIN CARD (GLASS EFFECT) */
+#card {
+  position: relative;
+  height: 520px;
+  width: 380px;
+
+  display: flex;
+  flex-direction: column;
+
+  border-radius: 24px;
+
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+  overflow: hidden;
+}
+
+/* STORIES BAR */
+#stories {
+  height: 110px;
+  padding: 14px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  border-bottom: 4px solid rgba(255, 255, 255, 0.08);
+}
+
+#stories::-webkit-scrollbar {
+  display: none;
+}
+
+/* STORY CIRCLE */
+.story {
+  flex: 0 0 auto;
+  height: 72px;
+  width: 72px;
+
+  border-radius: 50%;
+
+  padding: 3px;
+
+  background: linear-gradient(135deg, #ff6b6b, #c0392b, #f39c12);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.story:hover {
+  transform: scale(1.08);
+}
+
+/* IMAGE INSIDE STORY */
+.story img {
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+
+  border: 2px solid rgba(0, 0, 0, 0.4);
+}
+
+/* FULL SCREEN STORY VIEW */
+#full-screen {
+  position: absolute;
+  inset: 0;
+
+  background-size: cover;
+  background-position: center;
+
+  display: none;
+
+  animation: fadeIn 0.25s ease;
+}
+
+/* DARK OVERLAY (luxury depth) */
+#full-screen::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/* progress bar  */
+#progress-bar {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  height: 3px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#progress-fill {
+  height: 100%;
+  width: 0%;
+  background: white;
+  transition: width linear;
+}
+

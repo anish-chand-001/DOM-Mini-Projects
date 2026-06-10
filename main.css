@@ -1,0 +1,150 @@
+@import url("https://api.fontshare.com/v2/css?f[]=clash-display@500&f[]=stardom@400&f[]=trench-slab@400&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color:#fff;
+}
+
+
+/* LOCK SCREEN (NO SCROLL) */
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background: radial-gradient(circle at top, #3a1f2b, #120b10);
+  font-family: "Clash Display", sans-serif;
+}
+
+/* CENTER WRAPPER */
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#cursor {
+  height: 35px;
+  width: 35px;
+  background-color: #000;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  /* transition: all linear 0.1s; */
+   z-index: 99;
+  /* mix-blend-mode: difference; */
+  mix-blend-mode: difference;
+  background: white;
+  transform: translate(-50%, -50%);
+}
+
+/* MAIN CONTAINER */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  height: 90vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+
+/* TITLE (BIG + PREMIUM) */
+.title {
+  font-size: 3.5rem;
+  letter-spacing: 4px;
+  font-weight: 600;
+  font-family: "stardom", sans-serif;
+  background: linear-gradient(90deg, #ffffff, #bdbdbd);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* SUBTITLE */
+.subtitle {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.65);
+  margin-top: 10px;
+}
+
+/* GRID (IMPORTANT FIX) */
+.grid {
+  margin-top: 30px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+
+  flex: 1;
+  align-content: center;
+}
+
+.card {
+  position: relative;
+  text-decoration: none;
+
+  background-color: #c87740;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 120px;
+
+  font-size: 1.4rem;
+  font-weight: 500;
+
+  transition: all 0.35s ease;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  border-color: rgba(255, 255, 255, 0.35);
+
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.35),
+    0 0 25px rgba(255, 255, 255, 0.08);
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.18),
+    transparent
+  );
+
+  transition: 0.6s ease;
+}
+
+.card:hover::before {
+  left: 130%;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(255, 255, 255, 0.12),
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.card:hover::after {
+  opacity: 1;
+}

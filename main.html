@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini DOM Projects</title>
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div id="cursor"></div>
+      <h1 class="title">MINI DOM PROJECTS</h1>
+      <p class="subtitle">
+        A collection of interactive frontend experiments using Vanilla
+        JavaScript
+      </p>
+
+      <div class="grid">
+        <a class="card" href="./Friendify/index1.html">
+          <h2>Friendify</h2>
+          <!-- <p>Add and Remove friends with smooth animations</p> -->
+        </a>
+
+        <a class="card" href="./Heart-popup/index2.html">
+          <h2>Heart Popup</h2>
+          <!-- <p>Click to create floating heart animations</p> -->
+        </a>
+
+        <a class="card" href="./FlowCursor/index3.html">
+          <h2>FlowCursor</h2>
+          <!-- <p>Smooth custom cursor with lerp animation</p> -->
+        </a>
+
+        <a class="card" href="./HoverFlow/index4.html">
+          <h2>HoverFlow</h2>
+          <!-- <p>Image reveal on hover with DOM events</p> -->
+        </a>
+
+        <a class="card" href="./Insta-story/index5.html">
+          <h2>Instastory</h2>
+          <!-- <p>Insta story animation </p> -->
+        </a>
+      </div>
+
+      <footer>
+        <p>Built with ❤️ using HTML, CSS & JavaScript</p>
+      </footer>
+    </div>
+
+    <script>
+      document.body.style.cursor = "none";
+
+      const cursor = document.getElementById("cursor");
+
+      window.addEventListener("mousemove", (e) => {
+        cursor.style.left = e.clientX + "px";
+        cursor.style.top = e.clientY + "px";
+      });
+
+      // ─── OPTIONAL: silky lerp trail (purely cosmetic) ───────────────────────────
+      // Only add this block if you WANT a trailing effect.
+      // Remove it entirely for 1:1 instant cursor tracking.
+
+      let mx = 0,
+        my = 0,
+        cx = 0,
+        cy = 0;
+      let rafId;
+
+      window.addEventListener("mousemove", (e) => {
+        mx = e.clientX;
+        my = e.clientY;
+        if (!rafId) rafId = requestAnimationFrame(lerp);
+      });
+
+      function lerp() {
+        cx += (mx - cx) * 0.35;
+        cy += (my - cy) * 0.35;
+        cursor.style.left = cx + "px";
+        cursor.style.top = cy + "px";
+        rafId =
+          Math.abs(mx - cx) > 0.3 || Math.abs(my - cy) > 0.3
+            ? requestAnimationFrame(lerp)
+            : null; // ← stops rAF when idle (no wasted frames)
+      }
+    </script>
+  </body>
+</html>
