@@ -13,7 +13,7 @@ This project focuses on understanding real-world DOM manipulation, event handlin
 - Clean UI interaction (no page selection or glitches)  
 - Real-time DOM manipulation  
 
----
+--- 
 
 ## 🧠 Concepts Covered (DOM + JS)
 
