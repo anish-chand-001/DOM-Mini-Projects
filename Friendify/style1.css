@@ -1,0 +1,133 @@
+/* -------------------------------------------------------------------------- */
+
+
+/* 1. Import the font at the absolute top of the file */
+@import url("https://api.fontshare.com/v2/css?f[]=clash-display@500&f[]=stardom@400&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Gilroy", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #8b004a;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* CHANGED: Replaced #card with a flexible grid container for multiple cards */
+#friends-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  max-width: 1400px;
+}
+
+/* CHANGED: Turned #card into a reusable .user-card class */
+.user-card {
+  height: 550px;
+  width: 380px; /* Reduced width slightly so multiple cards fit beautifully side-by-side */
+  background-color: #f2efe7;
+  border-radius: 10px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.user-card img {
+  height: 55%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  object-position: center;
+  margin-bottom: 15px;
+}
+
+.user-card h2 {
+  font-size: 36px;
+  color: #8b004a;
+  text-align: center;
+  margin-bottom: 8px;
+  font-family: "Stardom", sans-serif;
+  font-weight: 550;
+}
+
+.user-card h5 {
+  font-size: 18px;
+  color: #52002c;
+  text-align: center;
+  margin-bottom: 10px;
+  font-family: "Clash Display", sans-serif;
+  font-weight: 550;
+}
+
+/* NEW: Dedicated dynamic status typography styling */
+.user-card .status {
+  font-size: 16px;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 25px;
+  font-family: "Clash Display", sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+/* Status state color definitions */
+.status-stranger {
+  color: #7a6e67;
+}
+
+.status-friend {
+  color: #0d6758;
+}
+
+/* Button layout container */
+.btn-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: auto; /* Pushes the button to the absolute bottom of the card */
+}
+
+/* Default styling for the action button (Add Friend State) */
+.btn-toggle-friend {
+  width: 100%;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #0d6758;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  font-family: "Clash Display", sans-serif;
+  transition: background-color 0.2s ease;
+}
+
+.btn-toggle-friend:hover {
+  background-color: #449688;
+}
+
+/* NEW/CHANGED: Modified button state when the user IS a friend (Remove Friend State) */
+.btn-toggle-friend.is-friend {
+  background-color: #831a1a;
+}
+
+.btn-toggle-friend.is-friend:hover {
+  background-color: #c53030;
+}
