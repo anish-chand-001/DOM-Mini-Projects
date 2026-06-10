@@ -4,6 +4,14 @@ A modern custom cursor implementation built using **Vanilla JavaScript**, focuse
 
 ---
 
+## 📸 Preview
+
+> A smooth, lag-free custom cursor with natural trailing motion
+
+![FlowCursor Preview](./cursor.png)
+
+---
+
 ## 🚀 Features
 
 - 🎯 Custom cursor replaces default system cursor
@@ -83,14 +91,6 @@ This project helps in understanding:
 - Add magnetic cursor behavior for buttons
 - Add trail particles / multi-dot cursor effect
 - Integrate GSAP for advanced animation control
-
----
-
-## 📸 Preview
-
-> A smooth, lag-free custom cursor with natural trailing motion
-
-![FlowCursor Preview](./cursor.png)
 
 ---
 
