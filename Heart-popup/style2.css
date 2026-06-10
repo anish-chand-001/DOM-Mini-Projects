@@ -1,0 +1,64 @@
+@import url("https://api.fontshare.com/v2/css?f[]=clash-display@500&f[]=stardom@400&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #f2b759;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+#container {
+  width: 550px;
+  height: 550px;
+  position: relative;
+  background-color: #0a4a3c;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+#container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+
+  /*   No blue highlight */
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+#container svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  width: 80px;
+  height: 80px;
+
+  color: rgb(206, 79, 79);
+  fill: rgb(206, 79, 79);
+
+  opacity: 0;
+
+  transform: translate(-50%, -50%) scale(0);
+
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+}
+
+
+
+/* ----------------------------------------------------------------------------------------- */
